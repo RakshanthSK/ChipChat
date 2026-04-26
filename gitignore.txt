@@ -1,0 +1,21 @@
+# ── Credentials ───────────────────────────────────────────
+# Never commit files containing real API keys or passwords
+config_secret.h
+secrets.h
+
+# ── Arduino build output ───────────────────────────────────
+*.bin
+*.elf
+*.hex
+build/
+
+# ── OS generated files ─────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Editor / IDE ───────────────────────────────────────────
+.vscode/
+*.code-workspace
+*.swp
+*~
